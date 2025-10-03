@@ -1,0 +1,3 @@
+[submodule "submodules/bsb-ascii"]
+	path = submodules/bsb-ascii
+	url = https://github.com/jkoop/bsb-ascii.git
